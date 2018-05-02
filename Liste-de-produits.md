@@ -32,6 +32,6 @@ Tous les produits qui entrent dans la fabrication de mes produits sont labellis�
 
 * **Tresse au beurre**
   * **Composition** :  blé bise claire, beurre, lait entier pasteurisé, sucre, gros sel de Guérande, levure, et dorure (oeuf, lait entier pasteurisé, sel fin)
-  * **Format**: tresse à plusieurs brins de 2kg (à la coupe)
-  * **Prix**: 17.-/kg à la coupe
+  * **Format**: tresse de 2kg (à la coupe), tresse de 700g
+  * **Prix**: 17.-/kg à la coupe, 12.- la tresse de 700g
   * **Vente / consommation**: Se vend jusqu'à un jour après le jour de fabrication (vente le jeudi si fabriqué le mercredi), se consomme jusqu'à 4 jours après la fabrication quand conservé dans un sachet plastique fermé.
