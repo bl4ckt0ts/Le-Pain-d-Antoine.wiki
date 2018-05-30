@@ -1,4 +1,4 @@
-Je fabrique les mercredis et vendredis matin et je livre les mêmes jours en début d'après-midi. La livraison est gratuite sur Bulle et à Colab Fribourg (vendredi seulement).
+Je fabrique les mercredis et vendredis matin et je livre les mêmes jours en début d'après-midi. La livraison est gratuite sur Bulle et à Colab Fribourg (vendredi seulement). Je ne livre pas ailleurs, je fabrique à pain pour un public local. 
 
 Pour les autres destinations en Gruyère, je demande une participation de 5.- au frais de transport. Cette participation est offerte dès 100.- de commande.
 
