@@ -1,4 +1,4 @@
-Un levain naturel est un mélanger d'eau et de farine qui a fermenté. C'est un milieu fait de toute une collection de levures et de bactéries. Pour maintenir un levain naturel, il faut le **nourrir**, c'est à dire lui donner de l'eau et de la farine régulièrement. On choisi de préférence un farine complète ou intégrale  qui a plus de nutriment. Par chez nous et pour l'eau, celle du robinet convient parfaitement. La procédure est la suivante:
+Un levain naturel est un mélange d'eau et de farine qui a fermenté. C'est un milieu fait de toute une collection de levures et de bactéries. Pour maintenir un levain naturel, il faut le **nourrir**, c'est à dire lui donner de l'eau et de la farine régulièrement. On choisi de préférence un farine complète ou intégrale  qui a plus de nutriments. Par chez nous l'eau du robinet convient parfaitement. La procédure est la suivante:
 
 * Prendre 40g de votre vieux levain
 * Le diluer dans 30g d'eau
