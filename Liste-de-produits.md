@@ -41,3 +41,9 @@ Tous les produits qui entrent dans la fabrication de mes produits sont labellis�
   * **Format**: tresse de 2kg (à la coupe), tresse de 700g
   * **Prix**: 17.-/kg à la coupe, 12.- la tresse de 700g
   * **Vente / consommation**: Se vend jusqu'à un jour après le jour de fabrication (vente le jeudi si fabriqué le mercredi), se consomme jusqu'à 4 jours après la fabrication quand conservé dans un sachet plastique fermé.
+
+* **Petit épeautre intégral** (engrain)
+  * **Composition** : farine de petit épeautre intégrale (engrain), eau, sel, levain de seigle (farine de seigle bise foncée, eau)
+  * **Format**: moulé 500g, moulé 1kg 
+  * **Prix** : 9.- les 500g, 17.- le kg
+  * **Vente / consommation**: très faible en gluten, connu pour être très digest. Se conserve 5 à 7 jours après fabrication.
