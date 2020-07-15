@@ -1,7 +1,7 @@
 Tous les produits qui entrent dans la fabrication de mes produits sont labellisé Bio et proviennent de Suisse, à l'exception du Safran qui provient de Perse, qui est cultivé sans produits phytosanitaires et dont les producteurs sont en reconversion Bio, et du sucre qui provient de Suisse et d'Allemagne (Bio de la Migros).
   
-* **Paysan**
-  * **Composition** : 70% blé bise foncée, 30% seigle bise foncée, gros sel de Guérande, levain de seigle.
+* **Campagne**
+  * **Composition** : 75% de farine de blé bise foncée, 25% de farine seigle bise foncée, ser marin, levain de seigle.
   * **Format** : miche, lamé en carré en 800g ou en 2kg (à la coupe)
   * **Prix** : 9.- les 800g, 10.-/kg à la coupe
   * **Vente / consommation**: Les pains à la coupe ne se vende pas le jour de la fabrication (temps nécessaire pour rassir et développer les arômes étant donné la taille). Se consomme jusqu'à une semaine après la fabrication si conservé dans un plastique fermé.
