@@ -12,11 +12,17 @@ Tous les produits qui entrent dans la fabrication de mes produits sont labellis�
   * **Prix** : 6.50 les 500g, 12.-/kg à la coupe
   * **Vente / consommation**: Les pains à la coupe ne se vende pas le jour de la fabrication (temps nécessaire pour rassir et développer les arômes étant donné la taille). Se consomme jusqu'à une semaine après la fabrication si conservé dans un plastique fermé.
 
-* **Complet**
+* **Complet** (le mercredi seulement)
   * **Composition** : blé intégral, gros sel de Guérande, levain de seigle
   * **Format** : batard, lamé en damier, en 500g ou en 2kg (à la coupe)
   * **Prix** : 5.50 les 500g, 10.-/kg à la coupe
   * **Vente / consommation**: Les pains à la coupe ne se vende pas le jour de la fabrication (temps nécessaire pour rassir et développer les arômes étant donné la taille). Se consomme jusqu'à une semaine après la fabrication si conservé dans un plastique fermé.
+
+* **Autrichien**
+  * **Composition** : seigle bise foncée, eau, farine de blé bise claire, levain de seigle (seigle, eau), sel de mer
+  * **Format** : batard, déchiure naturelle, en 500g ou 2kg (à la coupe)
+  * **Prix** : 5.50 les 500g, 10.-/kg à la coupe
+  * **Vente / consommation**: Se conserve 5 à 7 jours.
 
 * **Seigle**
   * **Composition** : seigle intégral, gros sel de Guérande, levain de seigle
