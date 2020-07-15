@@ -1,4 +1,4 @@
-Tous les produits qui entrent dans la fabrication de mes produits sont labellisé Bio et proviennent de Suisse, à l'exception du Safran qui provient de Perse, qui est cultivé sans produits phytosanitaires et dont les producteurs sont en reconversion Bio, et du sucre qui provient de Suisse et d'Allemagne (Bio de la Migros).
+Tous les produits qui entrent dans la fabrication de mes produits sont labellisé Bio Bourgeon, Bio Bourgeon Suisse ou Demeter.
   
 * **Campagne**
   * **Composition** : 75% de farine de blé bise foncée, 25% de farine seigle bise foncée, ser marin, levain de seigle.
